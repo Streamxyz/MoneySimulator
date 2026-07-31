@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lachwerkmove - Moving with a smile since 2018. Stress-free relocation services across Europe. Get your free quote today!">
+    <meta name="keywords" content="moving company, relocation, europe moving, residential moves, office moves, storage solutions">
+    <title>Lachwerkmove - Moving Made Easy. Moving Made Fun.</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent" class="cookie-banner">
+        <div class="cookie-content">
+            <p>We use cookies to improve your experience. By accepting, you agree to our use of cookies for analytics and marketing.</p>
+            <div class="cookie-buttons">
+                <button id="cookie-decline" class="btn-secondary">Decline</button>
+                <button id="cookie-settings" class="btn-secondary">Settings</button>
+                <button id="cookie-accept" class="btn-primary">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo">
+                <span class="logo-text">L<span class="smiley">☺</span>chwerkmove</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <div class="language-switcher">
+                        <button class="lang-btn active">EN</button>
+                        <button class="lang-btn">DE</button>
+                        <button class="lang-btn">FR</button>
+                        <button class="lang-btn">NL</button>
+                    </div>
+                    <a href="tel:+4940123456789" class="phone-cta">
+                        <i class="fas fa-phone"></i>
+                        <span>+49 40 123 456</span>
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="trust-badge">
+                    <span class="stars">★★★★★</span>
+                    <span class="badge-text">4.9★ | 500+ Moves Completed</span>
+                </div>
+                <h1>Moving Made Easy.<br><span class="highlight">Moving Made Fun.</span></h1>
+                <p class="hero-subtitle">Stress-Free Relocation Services Across Europe – From Your Door to Theirs.</p>
+                <a href="#quote-form" class="btn btn-large btn-primary">Get Your Free Quote</a>
+            </div>
+            
+            <!-- Quote Form -->
+            <div class="quote-form-container" id="quote-form">
+                <div class="quote-form-panel value-prop">
+                    <h3>Why Choose Lachwerkmove?</h3>
+                    <ul class="value-list">
+                        <li><i class="fas fa-check-circle"></i> Free, no-obligation quotes</li>
+                        <li><i class="fas fa-check-circle"></i> Professional, insured movers</li>
+                        <li><i class="fas fa-check-circle"></i> Flexible scheduling</li>
+                        <li><i class="fas fa-check-circle"></i> Full packing & unpacking service</li>
+                        <li><i class="fas fa-check-circle"></i> Storage solutions available</li>
+                        <li><i class="fas fa-check-circle"></i> Response within 2 hours</li>
+                    </ul>
+                </div>
+                
+                <div class="quote-form-panel form-panel">
+                    <form id="quote-request-form" class="quote-form">
+                        <h3>Request Your Free Quote</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <div class="phone-input">
+                                    <select id="country-code" name="country_code">
+                                        <option value="+49">🇩🇪 +49</option>
+                                        <option value="+31">🇳🇱 +31</option>
+                                        <option value="+32">🇧🇪 +32</option>
+                                        <option value="+33">🇫🇷 +33</option>
+                                        <option value="+34">🇪🇸 +34</option>
+                                        <option value="+43">🇦🇹 +43</option>
+                                    </select>
+                                    <input type="tel" id="phone" name="phone" required placeholder="123 456789">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="service-type">Service Type *</label>
+                                <select id="service-type" name="service_type" required>
+                                    <option value="">Select a service...</option>
+                                    <option value="residential">Residential Move</option>
+                                    <option value="office">Office & Commercial</option>
+                                    <option value="international">International Move</option>
+                                    <option value="packing">Packing & Unpacking</option>
+                                    <option value="storage">Storage Solutions</option>
+                                    <option value="moving-lift">Moving Lift</option>
+                                    <option value="small-move">Small Move</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="from-address">From Address *</label>
+                                <input type="text" id="from-address" name="from_address" required placeholder="Street, City, ZIP">
+                            </div>
+                            <div class="form-group">
+                                <label for="to-address">To Address *</label>
+                                <input type="text" id="to-address" name="to_address" required placeholder="Street, City, ZIP">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="move-date">Preferred Move Date *</label>
+                                <input type="date" id="move-date" name="move_date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Additional Details</label>
+                                <textarea id="message" name="message" rows="3" placeholder="Tell us more about your move..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="privacy-consent" name="privacy_consent" required>
+                            <label for="privacy-consent">I agree to the <a href="/privacy-policy">privacy policy</a> and consent to being contacted regarding my quote request. *</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-large btn-primary btn-full">Request My Quote</button>
+                        <p class="micro-trust"><i class="fas fa-shield-alt"></i> No obligation. We respond within 2 hours.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <i class="fas fa-star"></i>
+                    <div>
+                        <strong>4.9/5 Rating</strong>
+                        <span>Based on 500+ reviews</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-truck-moving"></i>
+                    <div>
+                        <strong>500+ Moves</strong>
+                        <span>Successfully completed</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-medal"></i>
+                    <div>
+                        <strong>Satisfaction Guarantee</strong>
+                        <span>100% satisfaction or we fix it</span>
+                    </div>
+                </div>
+                <div class="trust-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <strong>Fully Insured</strong>
+                        <span>Complete coverage included</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive moving solutions tailored to your needs</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Moves</h3>
+                    <p>Stress-free home relocation with professional care for all your belongings.</p>
+                    <a href="services/residential-moves.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Office & Commercial</h3>
+                    <p>Minimize downtime with efficient business relocation services.</p>
+                    <a href="services/office-commercial.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <h3>International Moves</h3>
+                    <p>Seamless cross-border moving across Europe and beyond.</p>
+                    <a href="services/international-moves.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Packing & Unpacking</h3>
+                    <p>Professional packing services to protect your valuables.</p>
+                    <a href="services/packing-unpacking.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Storage Solutions</h3>
+                    <p>Secure short-term and long-term storage facilities.</p>
+                    <a href="services/storage-solutions.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dolly"></i>
+                    </div>
+                    <h3>Moving Lift</h3>
+                    <p>External lift service for high-floor apartments without elevator access.</p>
+                    <a href="services/moving-lift.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Three simple steps to your stress-free move</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Request a Quote</h3>
+                    <p>Fill out our quick form or call us. Get a free, no-obligation quote within 2 hours.</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Schedule Your Move</h3>
+                    <p>Choose your preferred date and time. We'll handle all the planning and preparation.</p>
+                </div>
+                
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Enjoy Your Move</h3>
+                    <p>Our professional team handles everything. You just relax and enjoy your new space!</p>
+                </div>
+            </div>
+            
+            <div class="cta-center">
+                <a href="#quote-form" class="btn btn-large btn-primary">Start Your Move Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Customers Say</h2>
+                <p>Verified reviews from real customers</p>
+            </div>
+            
+            <div class="testimonials-carousel">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M." class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <strong>Sarah M.</strong>
+                            <span>Hamburg → Berlin</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p>"Absolutely fantastic service! The team was professional, friendly, and handled all our furniture with extreme care. Moving has never been this easy!"</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael K." class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <strong>Michael K.</strong>
+                            <span>Munich → Amsterdam</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p>"We moved internationally from Germany to the Netherlands. Lachwerkmove made the entire process seamless. Highly recommend their packing service!"</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma L." class="testimonial-avatar">
+                        <div class="testimonial-info">
+                            <strong>Emma L.</strong>
+                            <span>Brussels → Vienna</span>
+                        </div>
+                        <div class="testimonial-rating">★★★★★</div>
+                    </div>
+                    <p>"The best moving company I've ever used. They were on time, efficient, and even helped arrange furniture in our new apartment. Worth every euro!"</p>
+                </div>
+            </div>
+            
+            <div class="google-reviews-badge">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google" class="google-logo">
+                <div>
+                    <strong>4.9 out of 5</strong>
+                    <span>based on 500+ Google reviews</span>
+                </div>
+                <div class="trustindex-badge">
+                    <span>Verified by Trustindex</span>
+                    <i class="fas fa-check-circle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="locations-section" id="locations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Service Areas</h2>
+                <p>We operate across major European cities</p>
+            </div>
+            
+            <div class="locations-map">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Interactive Map</p>
+                    <div class="location-pins">
+                        <div class="pin" style="top: 30%; left: 45%;" data-city="Hamburg">📍</div>
+                        <div class="pin" style="top: 35%; left: 48%;" data-city="Berlin">📍</div>
+                        <div class="pin" style="top: 55%; left: 47%;" data-city="Munich">📍</div>
+                        <div class="pin" style="top: 28%; left: 42%;" data-city="Amsterdam">📍</div>
+                        <div class="pin" style="top: 32%; left: 44%;" data-city="Brussels">📍</div>
+                        <div class="pin" style="top: 58%; left: 50%;" data-city="Vienna">📍</div>
+                        <div class="pin" style="top: 65%; left: 40%;" data-city="Madrid">📍</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cities-grid">
+                <a href="locations/hamburg.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Hamburg</span>
+                </a>
+                <a href="locations/berlin.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Berlin</span>
+                </a>
+                <a href="locations/munich.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Munich</span>
+                </a>
+                <a href="locations/amsterdam.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Amsterdam</span>
+                </a>
+                <a href="locations/brussels.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Brussels</span>
+                </a>
+                <a href="locations/madrid.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Madrid</span>
+                </a>
+                <a href="locations/vienna.html" class="city-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Vienna</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <h2>Ready to Make Your Move?</h2>
+            <p>Get your free, no-obligation quote today and experience the Lachwerkmove difference.</p>
+            <div class="cta-buttons">
+                <a href="#quote-form" class="btn btn-large btn-primary">Get Free Quote</a>
+                <a href="tel:+4940123456789" class="btn btn-large btn-secondary">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-text">L<span class="smiley">☺</span>chwerkmove</span>
+                    </a>
+                    <p class="tagline">Moving with a smile since 2018</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Mönckebergstraße 1, 20095 Hamburg, Germany</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+4940123456789">+49 40 123 456</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@lachwerkmove.eu">info@lachwerkmove.eu</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 - 18:00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for moving tips and exclusive offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-note"><i class="fas fa-lock"></i> Double opt-in. No spam.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="legal-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="cookie-policy.html">Cookie Policy</a>
+                    <a href="impressum.html">Impressum</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+                <p>&copy; 2024 Lachwerkmove. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="tel:+4940123456789" class="sticky-call">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="#quote-form" class="sticky-quote">
+            Get Quote
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
